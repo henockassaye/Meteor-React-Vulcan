@@ -1,0 +1,27 @@
+# see http://docs.vulcanjs.org/packages
+
+vulcan:core
+
+############ Language Packages ############
+
+vulcan:i18n-en-us
+# vulcan:i18n-es-es
+
+############ Accounts Packages ############
+
+accounts-base@2.0.0
+accounts-password@2.0.0
+# accounts-twitter
+# accounts-facebook
+
+vulcan:debug
+# To run the backoffice
+vulcan:backoffice
+vulcan:accounts
+# Ui
+vulcan:ui-bootstrap
+# vulcan:ui-material
+
+meteortesting:mocha
+apollo
+service-configuration@1.1.0
